@@ -14,7 +14,7 @@ An exploratory data analysis (EDA) of match-level data from the **2022 Indian Pr
   * `won_by`, `margin`: Victory method (Runs vs. Wickets) and margin
   * `player_of_the_match`, `top_scorer`, `highscore`, `best_bowling`, `best_bowling_figure`: Individual match highlights
 
-## Key Analyses & Insights
+## Key Analysis & Insights
 
 ### 1. Team Performance & Match Outcomes
 * **Most Match Wins:** Gujarat topped the chart with **12 wins**, followed by Rajasthan (**10**), Banglore (**9**), and Lucknow (**9**). Delhi and Punjab won **7** each, Kolkata and Hyderabad won **6** each, and Chennai and Mumbai won **4** each.
